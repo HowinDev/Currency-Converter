@@ -3,9 +3,7 @@
 #include"initcombobox.h"
 void initComboBox(QComboBox *combo)
 {
-
     combo->addItem(QIcon(":/new/prefix1/x.png"),"","null");
-
     combo->addItem(QIcon(":/Valute/RUB.png"), "Российский рубль", "RUB");
     combo->addItem(QIcon(":/Valute/AUD.png"), "Австралийский доллар", "AUD");
     combo->addItem(QIcon(":/Valute/AZN.png"), "Азербайджанский манат", "AZN");
@@ -62,8 +60,4 @@ void initComboBox(QComboBox *combo)
     combo->addItem(QIcon(":/Valute/KRW.png"), "Вон", "KRW");
     combo->addItem(QIcon(":/Valute/JPY.png"), "Иен", "JPY");
     combo->addItem(QIcon(":/Valute/MMK.png"), "Кьятов", "MMK");
-
-
-
-
 }

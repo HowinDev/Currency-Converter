@@ -15,27 +15,26 @@ find_package(Qt${QT_VERSION_MAJOR} REQUIRED COMPONENTS Core)
 find_package(Qt${QT_VERSION_MAJOR} REQUIRED COMPONENTS Network)
 find_package(Qt6 REQUIRED COMPONENTS Network)
 set(PROJECT_SOURCES
-        main.cpp
-        mainwindow.cpp
-        mainwindow.h
-        mainwindow.ui
+    src/main.cpp
+    src/mainwindow.cpp
+    src/mainwindow.h
+    src/mainwindow.ui
 )
 
 if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
 
 
 qt_add_executable(Number
-        MANUAL_FINALIZATION
-        ${PROJECT_SOURCES}
-        .gitignore
-        res.qrc
+    MANUAL_FINALIZATION
+    ${PROJECT_SOURCES}
+    .gitignore
+    resources/icons/res.qrc
+    src/jsoncon.h
+    src/jsoncon.cpp
+    src/initcombobox.cpp
+    resources/currencies/Valute.qrc
 
-
-
-        jsoncon.h jsoncon.cpp
-        initcombobox.cpp
-        Valute.qrc
-        initcombobox.h
+    src/initcombobox.h
 
 
 

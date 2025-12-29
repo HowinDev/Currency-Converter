@@ -2,7 +2,7 @@
 #define JSONCON_H
 #include<QNetworkAccessManager>
 #include<QNetworkReply>
-#include "./ui_mainwindow.h"
+
 #include<QObject>
 
 class JsonCon: public QObject

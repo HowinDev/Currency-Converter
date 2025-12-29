@@ -6,8 +6,5 @@
         <file>close.png</file>
         <file>close_bool.png</file>
     </qresource>
-    <qresource prefix="/money"/>
-    <qresource prefix="/valute"/>
-    <qresource prefix="/Valute"/>
-    <qresource prefix="/ffrfff"/>
+
 </RCC>
